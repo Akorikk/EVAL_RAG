@@ -715,9 +715,11 @@ dependencies = [
     { name = "chromadb" },
     { name = "deepeval" },
     { name = "groq" },
+    { name = "jsonpointer" },
     { name = "langchain-chroma" },
     { name = "langchain-core" },
     { name = "langchain-groq" },
+    { name = "langchain-huggingface" },
     { name = "langchain-text-splitters" },
     { name = "pytest" },
     { name = "python-dotenv" },
@@ -729,9 +731,11 @@ requires-dist = [
     { name = "chromadb", specifier = ">=1.5.9" },
     { name = "deepeval", specifier = ">=4.3.7" },
     { name = "groq", specifier = ">=1.7.0" },
+    { name = "jsonpointer", specifier = ">=3.12" },
     { name = "langchain-chroma", specifier = ">=1.2.0" },
     { name = "langchain-core", specifier = ">=1.8.5" },
     { name = "langchain-groq", specifier = ">=1.2.1" },
+    { name = "langchain-huggingface", specifier = ">=1.3.0" },
     { name = "langchain-text-splitters", specifier = ">=1.2.0" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
@@ -1463,6 +1467,20 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/8f/6b/f20ff541e7d50848306c379541bc204b77ffff07b088688b3d78fe1072fb/langchain_groq-1.2.1.tar.gz", hash = "sha256:0ce10a14be647bf7d1c1c66348c8d7124a8ab6857cc6d65e4984fed7b2215752", size = 194702 }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/30/bb/b02a9c5b97a3bca9950d5671d760bd0134176dba6d5eb34911e9dbea583d/langchain_groq-1.2.1-py3-none-any.whl", hash = "sha256:c279273547baf192c32013ea66f2da69ef6469e30b147483999911ff1ba5bf77", size = 21665 },
+]
+
+[[package]]
+name = "langchain-huggingface"
+version = "1.3.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "huggingface-hub" },
+    { name = "langchain-core" },
+    { name = "tokenizers" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ed/14/9ace05172c24e010da5ecbdd65f564e6bf455e5dafbb5678289ff552b67c/langchain_huggingface-1.3.0.tar.gz", hash = "sha256:37acedc5e40d75045b3b9ceed4a29d62c1af306d17012b5d86c97966dd8561bb", size = 248826 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/73/9a/4b082023122f3bcc4206071aaf7d3f1f65df627da8014f4a19952265ee0c/langchain_huggingface-1.3.0-py3-none-any.whl", hash = "sha256:2944be5f2de653944565b6696d4c1bb72b8b8c54f12fc531c0896637d941de23", size = 34627 },
 ]
 
 [[package]]
